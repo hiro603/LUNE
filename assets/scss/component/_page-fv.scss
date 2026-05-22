@@ -1,0 +1,74 @@
+@use "../foundation" as f;
+
+/*!
+component > page-fv
+------------------------------
+*/
+.c-page-fv {
+    position: relative;
+    height: 90vh;
+    width: 100%;
+
+    &--top {
+        background-image: url(../../../assets/img/top/top-fv.webp);
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+.c-page-fv-content {
+    position: absolute;
+    top: 60%;
+    left: 8%;
+    transform: translate(-8%, -60%);
+
+    @include f.mq() {
+        text-align: center;
+    }
+}
+
+.c-page-fv-text {
+    font-size: 1.5rem;
+    margin-top: var(--space-md);
+
+    @include f.mq() {
+        margin-top: var(--space-lg);
+        font-size: 2rem;
+    }
+
+    span {
+        display: block;
+
+        @include f.mq() {
+            display: inline;
+        }
+    }
+}
+
+.c-page-scroll-hint {
+    margin-top: var(--space-md);
+    display: inline-flex;
+
+    @include f.mq() {
+        margin-top: var(--space-lg);
+    }
+
+    span {
+        width: 1px;
+        height: 70px;
+        background-color: var(--color-text-base);
+        display: block;
+        @include f.mq() {
+        margin-inline: auto;
+        height: 100px;
+        }
+    }
+}
+
+.c-page-scroll-text {
+    
+    @include f.mq() {
+        display: block;
+    }
+}
+

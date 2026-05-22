@@ -1,0 +1,30 @@
+@use "../foundation" as f;
+
+/*!
+layout > container
+------------------------------
+*/
+.l-container {
+  width: min(100% - (var(--gutter-sm) * 2), var(--content-width-lg));
+  margin-inline: auto;
+
+  &--md {
+    width: min(100% - (var(--gutter-sm) * 2), var(--content-width-md));
+  }
+
+  &--sm {
+    width: min(100% - (var(--gutter-sm) * 2), var(--content-width-sm));
+  }
+
+  @media screen and (min-width: 768px) {
+    width: min(100% - (var(--gutter-lg) * 2), var(--content-width-lg));
+
+    &--md {
+      width: min(100% - (var(--gutter-lg) * 2), var(--content-width-md));
+    }
+
+    &--sm {
+      width: min(100% - (var(--gutter-lg) * 2), var(--content-width-sm));
+    }
+  }
+}
