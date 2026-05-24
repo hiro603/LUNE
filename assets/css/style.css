@@ -318,6 +318,7 @@ utility > utility
   transition: opacity var(--transition-base), transform var(--transition-base);
   transition: opacity var(--transition-base), transform var(--transition-base), -webkit-transform var(--transition-base);
   position: relative;
+  margin-right: 100px;
 }
 .c-button::before {
   content: "";
@@ -654,6 +655,38 @@ component > page-fv
   -webkit-writing-mode: vertical-lr;
       -ms-writing-mode: tb-lr;
           writing-mode: vertical-lr;
+  font-size: 0.875rem;
+}
+
+.c-news-item {
+  overflow: hidden;
+}
+
+.c-news-item-link {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: var(--space-xs);
+  padding: 16px 10px;
+}
+@media screen and (min-width: 768px) {
+  .c-news-item-link {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    gap: var(--space-sm);
+  }
+}
+
+.c-news-item-date {
   font-size: 0.875rem;
 }
 
@@ -1197,12 +1230,11 @@ page > top > top-work
 page > top > top-flow
 ------------------------------
 */
-.top-flow {
-  background-color: var(--color-gray-light);
+.top-news {
+  background-color: var(--color-bg-base);
 }
 
-.top-flow-list {
-  margin-top: 40px;
+.top-news-content {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -1210,77 +1242,35 @@ page > top > top-flow
   -webkit-box-direction: normal;
       -ms-flex-direction: column;
           flex-direction: column;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  gap: 20px;
 }
 @media screen and (min-width: 768px) {
-  .top-flow-list {
-    margin-top: 60px;
+  .top-news-content {
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
     -webkit-box-orient: horizontal;
     -webkit-box-direction: normal;
         -ms-flex-direction: row;
             flex-direction: row;
-    gap: 40px;
   }
 }
 
-.top-flow-item {
-  text-align: center;
-  background-color: var(--color-white);
-  width: 210px;
-  height: 40px;
-  position: relative;
-  display: inline-block;
-  padding-block: 36px;
+.top-news-archive {
+  padding-block: var(--space-md);
 }
 @media screen and (min-width: 768px) {
-  .top-flow-item:not(:last-child)::before {
-    content: "";
-    height: 20px;
-    aspect-ratio: 0.6427876097;
-    clip-path: polygon(0 0, 100% 50%, 0 100%);
-    background: var(--color-gray-light);
-    position: absolute;
-    top: 47%;
-    right: -13px;
-    z-index: 2;
-  }
-  .top-flow-item:not(:last-child)::after {
-    content: "";
-    height: 30px;
-    aspect-ratio: 0.6427876097;
-    clip-path: polygon(0 0, 100% 50%, 0 100%);
-    background: var(--color-white);
-    position: absolute;
-    top: 40%;
-    right: -18px;
-    z-index: 1;
+  .top-news-archive {
+    padding-block: var(--space-lg);
   }
 }
 
-.top-flow-item-number {
-  font-size: 2.5rem;
-  font-weight: bold;
-  color: var(--color-primary);
-  display: block;
-  position: absolute;
-  top: -34px;
-  left: 50%;
-  -webkit-transform: translateX(-50%);
-          transform: translateX(-50%);
-  font-family: var(--font-family-en);
-}
-
-.top-flow-item-text {
-  display: block;
-  font-weight: 500;
-  font-size: 1.25rem;
-  line-height: 1;
+.top-news-btn {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end;
 }
 
 /*!
@@ -1296,6 +1286,7 @@ page > top > top-contact
       -ms-flex-direction: column;
           flex-direction: column;
   gap: var(--space-md);
+  overflow: hidden;
 }
 @media screen and (min-width: 768px) {
   .top-style {
@@ -1331,6 +1322,9 @@ page > top > top-contact
 @media screen and (min-width: 768px) {
   .top-style-item-img img {
     width: 210px;
+    aspect-ratio: 3/4;
+    -o-object-fit: cover;
+       object-fit: cover;
   }
 }
 

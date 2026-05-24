@@ -7,6 +7,7 @@
     opacity var(--transition-base),
     transform var(--transition-base);
   position: relative;
+  margin-right: 100px;
 
   &::before {
     content: "";

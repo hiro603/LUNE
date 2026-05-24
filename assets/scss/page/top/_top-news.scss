@@ -1,0 +1,35 @@
+@use "../../foundation" as f;
+
+/*!
+page > top > top-flow
+------------------------------
+*/
+.top-news {
+  background-color: var(--color-bg-base);
+}
+
+.top-news-content {
+  display: flex;
+  flex-direction: column;
+  @include f.mq() {
+    justify-content: space-between;
+    flex-direction: row;
+  }
+}
+
+.top-news-title {
+
+}
+
+.top-news-archive {
+  padding-block: var(--space-md);
+
+  @include f.mq() {
+    padding-block: var(--space-lg);
+  }
+}
+
+.top-news-btn {
+  display: flex;
+  align-items: flex-end;
+}
