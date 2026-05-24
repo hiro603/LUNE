@@ -8,6 +8,7 @@ page > top > top-contact
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
+  overflow: hidden;
 
   @include f.mq() {
     gap: var(--space-lg);
@@ -31,6 +32,8 @@ page > top > top-contact
 
     @include f.mq() {
       width: 210px;
+      aspect-ratio: 3/4;
+      object-fit: cover;
     }
   }
 }

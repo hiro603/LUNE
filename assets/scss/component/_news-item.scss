@@ -1,0 +1,30 @@
+@use "../foundation" as f;
+
+.c-news-item {
+    overflow: hidden;
+}
+.c-news-item-link{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    padding: 16px 10px;
+
+    @include f.mq() {
+        flex-direction: row;
+        align-items: center;
+        gap: var(--space-sm);
+    }
+}
+
+.c-news-item-date {
+    font-size: 0.875rem;
+}
+
+.c-news-item-title {
+
+}
+
+
+
+
+
