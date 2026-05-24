@@ -110,4 +110,20 @@ openBtn.addEventListener("click", () => {
   }
 });
 closeBtn.addEventListener("click", closeMenu);
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+      event.preventDefault();
+      closeMenu();
+  }
+});
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth >= 900) {
+      menu.close();
+      document.body.style.overflow = "";
+  }
+});
 };
+
+

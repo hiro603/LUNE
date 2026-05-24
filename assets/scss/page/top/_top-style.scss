@@ -1,0 +1,42 @@
+@use "../../foundation" as f;
+
+/*!
+page > top > top-contact
+------------------------------
+*/
+.top-style {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+
+  @include f.mq() {
+    gap: var(--space-lg);
+  }
+}
+
+.top-style-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+
+  @include f.mq() {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.top-style-item-img {
+  width: 100%;
+  img {
+
+    @include f.mq() {
+      width: 210px;
+    }
+  }
+}
+
+.top-style-btn {
+  @include f.mq() {
+    text-align: right;
+  }
+}

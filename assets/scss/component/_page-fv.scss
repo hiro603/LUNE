@@ -8,6 +8,7 @@ component > page-fv
     position: relative;
     height: 90vh;
     width: 100%;
+    z-index: var(--z-negative);
 
     &--top {
         background-image: url(../../../assets/img/top/top-fv.webp);
@@ -18,57 +19,54 @@ component > page-fv
 
 .c-page-fv-content {
     position: absolute;
-    top: 60%;
+    bottom: 35%;
     left: 8%;
-    transform: translate(-8%, -60%);
+}
 
-    @include f.mq() {
-        text-align: center;
+.c-page-fv-title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 300;
+    font-family: var(--font-family-logo);
+
+    span {
+        display: block;
     }
 }
 
 .c-page-fv-text {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     margin-top: var(--space-md);
 
     @include f.mq() {
         margin-top: var(--space-lg);
-        font-size: 2rem;
-    }
-
-    span {
-        display: block;
-
-        @include f.mq() {
-            display: inline;
-        }
+        font-size: 1.5rem;
     }
 }
 
+.c-page-scroll {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-md);
+    position: absolute;
+    left: 8%;
+    bottom: 5%;
+    
+}
+
 .c-page-scroll-hint {
-    margin-top: var(--space-md);
-    display: inline-flex;
-
-    @include f.mq() {
-        margin-top: var(--space-lg);
-    }
-
-    span {
         width: 1px;
         height: 70px;
         background-color: var(--color-text-base);
         display: block;
+        transform-origin: top;
+
         @include f.mq() {
-        margin-inline: auto;
-        height: 100px;
+            height: 100px;
         }
-    }
 }
 
 .c-page-scroll-text {
-    
-    @include f.mq() {
-        display: block;
-    }
+    writing-mode: vertical-lr;
+    font-size: 0.875rem;
 }
 
