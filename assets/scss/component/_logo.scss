@@ -8,10 +8,13 @@ component > logo
     display: inline-flex;
     flex-direction: column;
     gap: 0.2em;
-    text-align: center;
   
     color: inherit;
     transition: opacity var(--transition-base);
+
+    &-center {
+      text-align: center;
+    }
   
     &-main {
       font-family: var(--font-family-logo);
