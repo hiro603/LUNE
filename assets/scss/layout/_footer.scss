@@ -30,6 +30,12 @@ layout > footer
 
 .l-footer-content-nav-link {
     font-size: 0.875rem;
+
+    @media (any-hover: hover) {
+        &:hover{
+            opacity: 0.7;
+        }
+    }
 }
 
 .l-footer-bottom {
