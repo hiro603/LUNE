@@ -1,0 +1,36 @@
+@use "../foundation" as f;
+
+/*!
+component > definition
+------------------------------
+*/
+.c-definition-list {
+
+}
+
+.c-definition-item {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    @include f.mq() {
+        grid-template-columns: 100px 1fr;
+        gap: var(--space-md);
+        border-bottom: 1px solid var(--color-border);
+    }
+}
+
+.c-definition-item-term {
+    font-size: 0.875rem;
+    background-color: var(--color-bg-primary);
+    padding: var(--space-sm);
+
+}
+
+.c-definition-item-desc {
+    font-size: 0.875rem;
+    padding: var(--space-sm);
+
+    span {
+        display: block;
+    }
+}
