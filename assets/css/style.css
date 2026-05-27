@@ -620,6 +620,14 @@ component > page-fv
 .c-page-fv--top::before {
   display: none;
 }
+.c-page-fv--top::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: -webkit-gradient(linear, left top, right top, from(rgba(248, 246, 242, 0.28)), to(rgba(248, 246, 242, 0.04)));
+  background: linear-gradient(to right, rgba(248, 246, 242, 0.28), rgba(248, 246, 242, 0.04));
+  z-index: 1;
+}
 .c-page-fv--about {
   background-image: url(../img/about/about-fv.webp);
 }
@@ -1401,4 +1409,44 @@ page > about > concept
   .about-concept-img img {
     height: 400px;
   }
+}
+
+/*!
+page > about > feature
+------------------------------
+*/
+.about-feature-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-md);
+}
+@media screen and (min-width: 768px) {
+  .about-feature-list {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-lg);
+    margin-top: var(--space-lg);
+  }
+}
+
+.about-feature-item-img img {
+  border-radius: var(--radius-sm);
+}
+
+.about-feature-item-title {
+  font-size: 1.125rem;
+  margin-top: var(--space-sm);
+}
+@media screen and (min-width: 768px) {
+  .about-feature-item-title {
+    font-size: 1.25rem;
+  }
+}
+
+.about-feature-item-text {
+  margin-top: var(--space-sm);
+  font-size: 0.825rem;
+}
+.about-feature-item-text span {
+  display: block;
 }
