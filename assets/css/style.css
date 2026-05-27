@@ -227,6 +227,7 @@ iframe {
 :root {
   --z-negative: -1;
   --z-base: 1;
+  --z-content: 2;
   --z-header: 30;
 }
 
@@ -383,23 +384,28 @@ component > title
           flex-direction: column;
   gap: var(--space-sm);
 }
+.c-section-title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1px;
+  background-color: var(--color-text-base);
+  margin-top: var(--space-sm);
+}
 .c-section-title--center {
   text-align: center;
 }
 
 .c-section-title-en {
-  font-size: 0.875rem;
-  color: var(--color-text-base);
-  font-family: var(--font-family-en);
+  font-size: 1.5rem;
+  font-family: var(--font-family-logo);
   letter-spacing: 0.1em;
-  line-height: 1;
 }
 
 .c-section-title-ja {
-  font-weight: bold;
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: 0.875rem;
   letter-spacing: 0.1em;
-  line-height: 1.3;
+  line-height: 1;
 }
 
 /*!
@@ -597,17 +603,48 @@ component > page-fv
   height: 90vh;
   width: 100%;
   z-index: var(--z-negative);
-}
-.c-page-fv--top {
-  background-image: url(../../../assets/img/top/top-fv.webp);
   background-size: cover;
   background-position: center;
+}
+.c-page-fv::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: -webkit-gradient(linear, left top, right top, from(rgba(255, 255, 255, 0.92)), color-stop(20%, rgba(255, 255, 255, 0.75)), color-stop(40%, rgba(255, 255, 255, 0.4)), color-stop(70%, rgba(255, 255, 255, 0)));
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.75) 20%, rgba(255, 255, 255, 0.4) 40%, rgba(255, 255, 255, 0) 70%);
+  z-index: 1;
+}
+.c-page-fv--top {
+  background-image: url(../img/top/top-fv.webp);
+}
+.c-page-fv--top::before {
+  display: none;
+}
+.c-page-fv--about {
+  background-image: url(../img/about/about-fv.webp);
 }
 
 .c-page-fv-content {
   position: absolute;
   bottom: 35%;
   left: 8%;
+  z-index: var(--z-content);
+}
+
+.c-page-fv-title-wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+.c-page-fv-title-ja {
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+  line-height: 1;
 }
 
 .c-page-fv-title {
@@ -629,6 +666,9 @@ component > page-fv
     font-size: 1.5rem;
   }
 }
+.c-page-fv-text span {
+  display: block;
+}
 
 .c-page-scroll {
   display: grid;
@@ -637,6 +677,7 @@ component > page-fv
   position: absolute;
   left: 8%;
   bottom: 5%;
+  z-index: var(--z-content);
 }
 
 .c-page-scroll-hint {
@@ -999,6 +1040,15 @@ layout > footer
   display: block;
 }
 
+.l-footer-content-nav-title-en {
+  font-family: var(--font-family-logo);
+  letter-spacing: 0.1em;
+}
+
+.l-footer-content-nav-list {
+  margin-top: var(--space-md);
+}
+
 .l-footer-content-nav-link {
   font-size: 0.875rem;
 }
@@ -1118,6 +1168,7 @@ page > top > top-about
   width: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+  border-radius: var(--radius-lg) 0 0 var(--radius-lg);
 }
 @media screen and (min-width: 768px) {
   .top-concept-img img {
@@ -1297,4 +1348,57 @@ page > privacy > privacy
   aspect-ratio: 1/1;
   background-color: var(--color-font-base);
   border-radius: 50%;
+}
+
+/*!
+page > about > concept
+------------------------------
+*/
+.about-concept {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+@media screen and (min-width: 768px) {
+  .about-concept {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+    margin-inline: auto;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .about-concept-content {
+    margin-top: var(--space-sm);
+  }
+}
+
+.about-concept-message {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 500;
+  margin-top: var(--space-md);
+}
+.about-concept-message span {
+  display: block;
+}
+
+.about-concept-text {
+  margin-top: var(--space-md);
+}
+.about-concept-text span {
+  display: block;
+}
+
+.about-concept-img img {
+  height: 300px;
+  display: block;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+@media screen and (min-width: 768px) {
+  .about-concept-img img {
+    height: 400px;
+  }
 }

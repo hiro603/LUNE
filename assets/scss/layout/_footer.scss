@@ -28,6 +28,15 @@ layout > footer
     }
 }
 
+.l-footer-content-nav-title-en {
+    font-family: var(--font-family-logo);
+    letter-spacing: 0.1em;
+}
+
+.l-footer-content-nav-list {
+    margin-top: var(--space-md);
+}
+
 .l-footer-content-nav-link {
     font-size: 0.875rem;
 
