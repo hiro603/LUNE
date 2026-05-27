@@ -1,0 +1,51 @@
+@use "../../foundation" as f;
+
+/*!
+page > about > feature
+------------------------------
+*/
+.about-feature {
+
+}
+
+.about-feature-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    margin-top: var(--space-md);
+
+    @include f.mq() {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-lg);
+        margin-top: var(--space-lg);
+    }
+}
+
+.about-feature-item {
+
+}
+
+.about-feature-item-img {
+    img {
+        border-radius: var(--radius-sm);
+    }
+}
+
+.about-feature-item-title {
+    font-size: 1.125rem;
+    margin-top: var(--space-sm);
+
+    @include f.mq() {
+        font-size: 1.25rem;
+    }
+}
+
+.about-feature-item-text {
+    margin-top: var(--space-sm);
+    font-size: 0.825rem;
+
+    span {
+        display: block;
+    }
+}
+
