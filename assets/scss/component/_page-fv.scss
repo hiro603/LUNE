@@ -9,11 +9,33 @@ component > page-fv
     height: 90vh;
     width: 100%;
     z-index: var(--z-negative);
+    background-size: cover;
+    background-position: center;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.92) 0%,
+        rgba(255, 255, 255, 0.75) 20%,
+        rgba(255, 255, 255, 0.4) 40%,
+        rgba(255, 255, 255, 0) 70%
+    );
+        z-index: 1;
+    }
 
     &--top {
-        background-image: url(../../../assets/img/top/top-fv.webp);
-        background-size: cover;
-        background-position: center;
+        background-image: url(../img/top/top-fv.webp);
+
+        &::before {
+            display: none;
+        }
+    }
+
+    &--about {
+        background-image: url(../img/about/about-fv.webp);
     }
 }
 
@@ -21,12 +43,25 @@ component > page-fv
     position: absolute;
     bottom: 35%;
     left: 8%;
+    z-index: var(--z-content);
+}
+
+.c-page-fv-title-wrap {
+    display: flex;
+    flex-direction: column;
+}
+
+.c-page-fv-title-ja {
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+    line-height: 1;
 }
 
 .c-page-fv-title {
     font-size: clamp(2rem, 5vw, 4rem);
     font-weight: 300;
     font-family: var(--font-family-logo);
+    
 
     span {
         display: block;
@@ -41,6 +76,10 @@ component > page-fv
         margin-top: var(--space-lg);
         font-size: 1.5rem;
     }
+
+    span {
+        display: block;
+    }
 }
 
 .c-page-scroll {
@@ -50,7 +89,7 @@ component > page-fv
     position: absolute;
     left: 8%;
     bottom: 5%;
-    
+    z-index: var(--z-content);
 }
 
 .c-page-scroll-hint {
