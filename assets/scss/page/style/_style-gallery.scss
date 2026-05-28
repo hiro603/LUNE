@@ -1,0 +1,109 @@
+@use "../../foundation" as f;
+
+/*!
+page > style > style-gallery
+------------------------------
+*/
+
+.style-gallery-category {
+    display: flex;
+    justify-content: center;
+    padding-block: var(--space-md);
+
+    @include f.mq() {
+        padding-block: var(--space-lg);
+    }
+}
+
+.style-gallery-category-list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    overflow-x: scroll;
+    flex-wrap: nowrap;
+
+
+    @include f.mq() {
+        gap: var(--space-xl);
+    }
+}
+
+.style-gallery-category-link {
+    text-transform: uppercase;
+    transition: background-size var(--transition-base);
+}
+
+.style-gallery-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+
+    @include f.mq() {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-lg);
+    }
+}
+
+.style-gallery-item {
+    transition: transform var(--transition-base);
+
+    @media (any-hover: hover) {
+        &:hover{
+            transform: scale(1.03);
+
+        }
+    }
+}
+
+.style-gallery-item-img {
+    img {
+        border-radius: var(--radius-md) var(--radius-md) 0 0;
+    }
+}
+
+.style-gallery-item-content {
+    text-transform: uppercase;
+    border: 1px solid var(--color-border);
+    padding: var(--space-sm);
+
+    @include f.mq() {
+        padding: var(--space-md);
+    }
+}
+
+.style-gallery-item-category {
+    font-size: 0.75rem;
+    line-height: 1;
+    display: block;
+}
+
+.style-gallery-item-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    font-family: var(--font-family-en);
+    line-height: 1;
+    margin-top: var(--space-xs);
+
+    &::after {
+        content: "";
+        display: block;
+        width: 30px;
+        height: 1px;
+        background-color: var(--color-text-base);
+        margin-top: var(--space-sm);
+
+        @include f.mq() {
+            margin-top: var(--space-md);
+        }
+    }
+}
+
+.style-gallery-pagination {
+    text-align: center;
+    padding-block: var(--space-md);
+
+    @include f.mq() {
+        padding-block: var(--space-lg);
+    }
+}
+

@@ -1,0 +1,42 @@
+@use "../foundation" as f;
+
+/*!
+component > pagination
+------------------------------
+*/
+
+.c-pagination-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-sm);
+
+    @include f.mq() {
+        gap: var(--space-lg);
+    }
+}
+
+.c-pagination-item--current {
+    opacity: 0.5;
+    border-bottom: 1px solid var(--color-text-base);
+}
+
+.c-pagination-item-link {
+    transition: opacity var(--transition-base);
+
+    @media (any-hover: hover) {
+        &:hover{
+            opacity: 0.6;
+        }
+    }
+}
+
+.c-pagination-icon--next {
+    background-image: url(../../assets/img/style/icon-arrow-right.svg);
+    background-size: cover;
+    background-position: center;
+    width: 26px;
+    aspect-ratio: 1 / 1;
+    display: block;
+}
+

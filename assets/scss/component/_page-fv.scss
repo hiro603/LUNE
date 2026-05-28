@@ -11,6 +11,7 @@ component > page-fv
     z-index: var(--z-negative);
     background-size: cover;
     background-position: center;
+    
 
     &::before {
         content: "";
@@ -25,8 +26,6 @@ component > page-fv
     );
         z-index: 1;
     }
-
-    
 
     &--top {
         background-image: url(../img/top/top-fv.webp);
@@ -52,6 +51,11 @@ component > page-fv
     &--about {
         background-image: url(../img/about/about-fv.webp);
     }
+
+    &--style {
+        background-image: url(../img/style/style.webp);
+        background-position: center top;
+    }
 }
 
 .c-page-fv-content {
@@ -59,6 +63,10 @@ component > page-fv
     bottom: 35%;
     left: 8%;
     z-index: var(--z-content);
+}
+
+.c-page-fv-img {
+
 }
 
 .c-page-fv-title-wrap {

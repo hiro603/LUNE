@@ -27,6 +27,10 @@ component > title
     font-size: 1.5rem;
     font-family: var(--font-family-logo);
     letter-spacing: 0.1em;
+
+    &--small {
+        font-size: 0.875rem;
+    }
 }
 
 .c-section-title-ja {
@@ -35,4 +39,7 @@ component > title
     line-height: 1;
 }
 
-
+.c-page-title {
+    text-transform: uppercase;
+    letter-spacing: .08em;
+  }
