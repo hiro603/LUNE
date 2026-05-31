@@ -21,7 +21,12 @@ page > style > style-gallery
     gap: var(--space-md);
     overflow-x: scroll;
     flex-wrap: nowrap;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
 
+    &::-webkit-scrollbar {
+        display: none;
+    }
 
     @include f.mq() {
         gap: var(--space-xl);

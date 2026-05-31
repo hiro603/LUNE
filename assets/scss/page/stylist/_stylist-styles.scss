@@ -1,0 +1,85 @@
+@use "../../foundation" as f;
+
+/*!
+page > stylist > stylist-styles
+------------------------------
+*/
+.stylist-styles {
+
+}
+
+.stylist-styles-head {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: var(--space-sm);
+
+    @include f.mq() {
+        flex-direction: row;
+    }
+}
+
+.stylist-styles-btn {
+    margin-left: auto;
+}
+
+.stylist-styles-title {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-right: auto;
+
+    @include f.mq() {
+        gap: var(--space-md);
+    }
+}
+
+.stylist-styles-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+
+    @include f.mq() {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-lg);
+        margin-top: var(--space-lg);
+    }
+}
+
+.stylist-styles-item {
+    transition: scale var(--transition-base);
+
+    @media (any-hover: hover) {
+        &:hover{
+            scale: 1.03;
+        }
+    }
+}
+
+.stylist-styles-item-img {
+    img {
+        border-radius: var(--radius-md);
+    }
+}
+
+.stylist-styles-item-content {
+    padding: var(--space-sm);
+}
+
+.stylist-styles-item-category {
+    line-height: 1;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    border-radius: var(--radius-sm);
+}
+
+.stylist-styles-item-title {
+    margin-top: var(--space-xs);
+    font-size: 1.25rem;
+    line-height: 1;
+
+    @include f.mq() {
+        font-size: 1.5rem;
+    }
+}

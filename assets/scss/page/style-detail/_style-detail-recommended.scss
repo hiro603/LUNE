@@ -1,0 +1,81 @@
+@use "../../foundation" as f;
+
+/*!
+page > style-detail > style-detail-recommended
+------------------------------
+*/
+.style-detail-recommended-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+
+    @include f.mq() {
+        grid-template-columns: minmax(300px, 400px) 1fr;
+        gap: var(--space-xl);
+        align-items: end;
+    }
+}
+
+.style-detail-recommended {
+    background-color: var(--color-bg-primary);
+}
+
+.style-detail-recommended-menu {
+
+}
+
+.style-detail-recommended-menu-title {
+    line-height: 1;
+}
+
+.style-detail-recommended-styling {
+    
+}
+
+.style-detail-recommended-styling-title {
+    text-transform: uppercase;
+}
+
+.style-detail-recommended-styling-img {
+    img {
+        border-radius: var(--radius-md);
+    }
+}
+
+.style-detail-recommended-styling-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+
+    @include f.mq() {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-lg);
+        margin-top: var(--space-md);
+    }
+}
+
+.style-detail-recommended-styling-content-wrap {
+    
+}
+
+.style-detail-recommended-styling-content-text {
+    span {
+        display: block;
+    }
+}
+
+.style-detail-recommended-styling-content-title {
+    padding-top: var(--space-md);
+
+    @include f.mq() {
+        padding-top: var(--space-lg);
+    }
+}
+
+.style-detail-recommended-styling-content-list {
+}
+
+.style-detail-recommended-styling-content-item {
+    font-size: 0.875rem;
+}
+

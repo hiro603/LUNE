@@ -32,6 +32,13 @@
     transform: rotate(25deg);
   }
 
+  &--white {
+    &::after,
+    &::before {
+      background-color: var(--color-text-white);
+    }
+  }
+
   @media (any-hover: hover) {
     &:hover {
       opacity: 0.6;

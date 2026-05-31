@@ -56,13 +56,32 @@ component > page-fv
         background-image: url(../img/style/style.webp);
         background-position: center top;
     }
+
+    &--stylist {
+        background-image: url(../img/style/style10.webp);
+    }
+
+    &--style-detail {
+        background-image: url(../img/style/style9.webp);
+    }
 }
 
 .c-page-fv-content {
     position: absolute;
-    bottom: 35%;
+    top: 35%;
     left: 8%;
     z-index: var(--z-content);
+
+    &--stylist {
+        right: 8%;
+        top: 35%;
+        left: auto;
+    }
+
+    &--style-detail {
+        top: 20%;
+        left: 8%;
+    }
 }
 
 .c-page-fv-img {

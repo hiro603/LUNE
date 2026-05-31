@@ -5,3 +5,58 @@ layout > cta
 ------------------------------
 */
 
+.l-cta {
+    background-image: url(../../assets/img/style/cta.webp);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: clamp(420px, 45vw, 600px);
+}
+
+.l-cta-message {
+    font-size: clamp(1.25rem, 4vw, 2.5rem);
+    color: var(--color-text-white);
+    
+
+    span {
+        display: block;
+    }
+}
+
+.l-cta-text {
+    color: var(--color-text-white);
+    margin-top: var(--space-md);
+
+    @include f.mq() {
+        margin-top: var(--space-md);
+    }
+}
+
+.l-cta-btn {
+    margin-top: var(--space-md);
+
+    @include f.mq() {
+        margin-top: var(--space-lg);
+    }
+}
+
+.l-cta-button-link {
+    padding: 8px 16px;
+    background-color: var(--color-text-white);
+    width: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-sm);
+
+    &::after {
+        content: "";
+        display: inline-block;
+        width: 26px;
+        aspect-ratio: 1/1;
+        background-image: url(../../assets/img/style/icon-arrow-right.svg);
+        background-size: cover;
+        background-position: center;
+    }
+}
+

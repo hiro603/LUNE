@@ -1,0 +1,47 @@
+@use "../../foundation" as f;
+
+/*!
+page > stylist > stylist-message
+------------------------------
+*/
+.stylist-message {
+    background-color: var(--color-bg-primary);
+}
+
+.stylist-message-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+
+    @include f.mq() {
+        grid-template-columns: 1fr 500px 1fr;
+        gap: var(--space-lg);
+    }
+}
+
+.stylist-text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+
+    @include f.mq() {
+        gap: var(--space-lg);
+    }
+
+    span {
+        display: block;
+    }
+}
+
+.stylist-text--1 {
+
+}
+
+.stylist-text--2 {
+
+}
+
+.stylist-profile-img {
+
+}
+

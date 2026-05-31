@@ -28,8 +28,16 @@ component > title
     font-family: var(--font-family-logo);
     letter-spacing: 0.1em;
 
+    &--white {
+        color: var(--color-text-white);
+    }
+
     &--small {
         font-size: 0.875rem;
+    }
+
+    &--large {
+        font-size: 2rem;
     }
 }
 
@@ -37,6 +45,10 @@ component > title
     font-size: 0.875rem;
     letter-spacing: 0.1em;
     line-height: 1;
+
+    &--large {
+        font-size: 1.5rem;
+    }
 }
 
 .c-page-title {

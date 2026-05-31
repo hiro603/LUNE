@@ -4,3 +4,77 @@
 page > style > style-created
 ------------------------------
 */
+.style-created {
+    color: var(--color-text-white);
+}
+
+.style-created-inner {
+    background-image: url(../../assets/img/style/style10.webp);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 50vh;
+    position: relative;
+    padding: var(--space-lg);
+    position: relative;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+
+        @include f.mq() {
+            background: rgba(0, 0, 0, 0.25);
+        }
+      }
+}
+
+.style-created-title {
+    z-index: var(--z-content);
+    color: var(--color-text-base);
+}
+
+.style-created-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+
+    @include f.mq() {
+        gap: var(--space-lg);
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 8%;
+    }
+}
+
+.style-created-content-title {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    z-index: var(--z-content);
+}
+
+.style-created-content-title-text {
+
+}
+
+.style-created-content-title-name {
+    font-size: 2rem;
+    font-weight: 700;
+    font-family: var(--font-family-logo);
+    line-height: 1;
+}
+
+.style-created-content-text {
+    z-index: var(--z-content);
+
+    span {
+        display: block;
+    }
+}
+
+.style-created-content-btn {
+}
+

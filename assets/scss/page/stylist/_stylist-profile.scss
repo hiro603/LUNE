@@ -1,0 +1,25 @@
+@use "../../foundation" as f;
+
+/*!
+page > stylist > stylist-profile
+------------------------------
+*/
+.stylist-profile {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+
+    @include f.mq() {
+        grid-template-columns: 1fr 500px 1fr;
+        gap: var(--space-lg);
+    }
+}
+
+.stylist-profile-img {
+    img {
+        border-radius: var(--radius-md);
+        object-fit: cover;
+        width: 100%;
+        aspect-ratio: 1/1;
+    }
+}
