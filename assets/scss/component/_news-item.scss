@@ -7,9 +7,20 @@
     display: flex;
     flex-direction: column;
     gap: var(--space-xs);
-    padding: 16px 10px;
+    padding: 24px 16px;
     transition: opacity var(--transition-base);
+    border-bottom: 1px solid var(--color-border);
 
+    &::after {
+        content: "";
+        display: block;
+        background-image: url(../img/style/icon-arrow-right.svg);
+        background-size: cover;
+        background-position: center;
+        width: 26px;
+        aspect-ratio: 1 / 1;
+        margin-left: auto;
+    }
     @include f.mq() {
         flex-direction: row;
         align-items: center;
@@ -25,6 +36,17 @@
 
 .c-news-item-date {
     font-size: 0.875rem;
+}
+
+.c-news-item-category {
+    font-size: 0.75rem;
+    color: var(--color-bg-accent);
+    background-color: var(--color-bg-primary);
+    padding: 2px 8px;
+    width: 85px;
+    text-align: center;
+    border-radius: var(--border-radius-sm);
+    text-transform: uppercase;
 }
 
 .c-news-item-title {

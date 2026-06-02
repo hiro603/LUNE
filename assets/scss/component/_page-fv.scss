@@ -61,8 +61,40 @@ component > page-fv
         background-image: url(../img/style/style10.webp);
     }
 
-    &--style-detail {
+    &--style-medium {
         background-image: url(../img/style/style9.webp);
+    }
+
+    &--style-short {
+        background-image: url(../img/style-detail/style-short-fv.webp);
+    }
+
+    &--style-bob {
+        background-image: url(../img/style-detail/bob-fv.webp);
+    }
+
+    &--style-long {
+        background-image: url(../img/style-detail/long-fv.webp);
+    }
+
+    &--style-hilight {
+        background-image: url(../img/style-detail/style-detail4.webp);
+    }
+
+    &--perm {
+        background-image: url(../img/style-detail/perm-fv.webp);
+    }
+
+    &--menu {
+        background-image: url(../img/menu/menu-fv.webp);
+    }
+
+    &--news {
+        background-image: url(../img/news/news-fv.webp);
+    }
+
+    &--contact {
+        background-image: url(../img/contact/contact-fv.webp);
     }
 }
 
@@ -151,3 +183,63 @@ component > page-fv
     font-size: 0.875rem;
 }
 
+.c-page-fv-contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
+}
+
+.c-page-fv-contact-info-item {
+    
+}
+
+.c-page-fv-contact-info-item-link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+
+    &-wrap {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &::before {
+        content: "";
+        display: inline-block;
+        align-items: center;
+        width: 24px;
+        aspect-ratio: 1/1;
+        background-size: cover;
+        background-position: center;
+    }
+
+    &--tel {
+        &::before {
+            background-image: url(../img/contact/icon-phone.svg);
+        }
+    }
+
+    &--line {
+        &::before {
+            background-image: url(../img/contact/icon-line.svg);
+        }
+    }
+
+    &--form {
+        &::before {
+            background-image: url(../img/contact/icon-mail2.svg);
+        }
+    }
+}
+
+.c-page-fv-contact-info-item-link--number {
+
+    @include f.mq() {
+        font-size: 1.5rem;
+    }
+}
+
+.c-page-fv-contact-info-item-link--time {
+    font-size: 0.875rem;
+}

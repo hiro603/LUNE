@@ -5,8 +5,8 @@ component > form
 ------------------------------
 */
 .c-form-required {
-  background-color: red;
-  color: var(--color-white);
+  background-color: var(--color-bg-primary);
+  color: var(--color-bg-accent);
   font-size: 0.75rem;
   padding: 2px 6px;
   border-radius: 5px;
@@ -15,18 +15,17 @@ component > form
 .c-form-text {
   width: 100%;
   padding: 12px 8px;
-  border-radius: 8px;
-  background-color: var(--color-gray-light);
+  border-bottom: 1px solid var(--color-bg-primary);
 
   &::placeholder {
-    color: var(--color-gray);
+    color: var(--color-bg-primary);
   }
 
   &:focus {
     outline: 1px solid var(--color-gray);
   }
 }
-.c-form-textarea {
-  min-height: 200px;
+.c-form-text--textarea {
+  min-height: 100px;
   field-sizing: content;
 }

@@ -45,7 +45,7 @@ page > style > style-gallery
 
     @include f.mq() {
         grid-template-columns: repeat(2, 1fr);
-        gap: var(--space-lg);
+        gap: var(--space-xl);
     }
 }
 

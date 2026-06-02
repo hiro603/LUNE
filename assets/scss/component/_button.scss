@@ -46,3 +46,36 @@
     }
   }
 }
+
+.c-button--large {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 16px 24px;
+  border: 1px solid var(--color-bg-accent);
+  min-width: 240px;
+
+  @include f.mq() {
+    min-width: 600px;
+  }
+}
+
+.c-button--arrow {
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 10px;
+  fill: none;
+  stroke: var(--color-bg-accent);
+  stroke-width: 3;
+
+  @include f.mq() {
+    width: 150px;
+    right: 50px;
+    stroke-width: 1;
+  }
+}

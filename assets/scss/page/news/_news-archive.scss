@@ -1,0 +1,14 @@
+@use "../../foundation" as f;
+
+/*!
+page > news > news-archive
+------------------------------
+*/
+.news-archive-btn {
+  text-align: center;
+  margin-top: var(--space-lg);
+
+  @include f.mq() {
+    margin-top: var(--space-xl);
+  }
+}

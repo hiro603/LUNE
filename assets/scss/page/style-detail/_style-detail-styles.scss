@@ -4,3 +4,44 @@
 page > style-detail > style-detail-styles
 ------------------------------
 */
+.style-detail-styles-head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+
+    @include f.mq() {
+        flex-direction: row;
+        align-items: center;
+        gap: var(--space-md);
+    }
+}
+
+.style-detail-styles-head-btn {
+    margin-left: auto;
+}
+
+.style-detail-styles-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+
+    @include f.mq() {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-xl);
+        margin-top: var(--space-lg);
+    }
+}
+
+.style-detail-styles-item-img {
+    img {
+        border-radius: var(--radius-md);
+        object-fit: cover;
+    }
+}
+
+.style-detail-styles-item-title {
+    padding: var(--space-sm);
+    line-height: 1;
+}
+

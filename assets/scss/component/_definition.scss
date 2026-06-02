@@ -20,7 +20,7 @@ component > definition
     grid-template-columns: 1fr;
 
     @include f.mq() {
-        grid-template-columns: 150px 1fr;
+        grid-template-columns: 200px 1fr;
         gap: var(--space-md);
         border-bottom: 1px solid var(--color-border);
     }
@@ -47,6 +47,9 @@ component > definition
         }
     }
 
+    span {
+        display: block;
+    }
 }
 
 .c-definition-item-desc {
