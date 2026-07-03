@@ -2,7 +2,7 @@ export const initializeScrollFade = () => {
     const scrollLine = document.querySelectorAll('.js-scroll-line');
     const scrollText = document.querySelectorAll('.js-scroll-text');
 
-    if (!scrollLine || !scrollText) return;
+    if (!scrollLine.length || !scrollText.length) return;
 
     gsap.set(scrollLine, {
         scaleY: 0,

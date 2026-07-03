@@ -41,7 +41,7 @@ layout > cta
 }
 
 .l-cta-button-link {
-    padding: 8px 16px;
+    padding: var(--space-xs) var(--space-sm);
     background-color: var(--color-text-white);
     width: 240px;
     display: flex;

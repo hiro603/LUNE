@@ -8,11 +8,11 @@ page > top > top-about
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-lg);
-  margin-inline: 20px;
+  margin-inline: var(--space-sm-plus);
 
   @include f.mq() {
     grid-template-columns:minmax(300px, 400px) 1fr;
-    gap: 120px;
+    gap: var(--space-2xl);
     margin: 0;
     padding-left: clamp(100px, 12vw, 200px);
   }

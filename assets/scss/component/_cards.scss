@@ -7,10 +7,10 @@ component > cards
 .card-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: var(--space-md);
 
   @include f.mq() {
     flex-direction: row;
-    gap: 40px;
+    gap: var(--space-lg);
   }
 }

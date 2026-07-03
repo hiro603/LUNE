@@ -5,7 +5,8 @@ import { initializeAboutStaffSlider } from "./slider/staff-slider.js";
 import { initializeScrollFade } from "./fade/scroll-fade.js";
 // import { initializeFormValidation } from "./form/form-validation.js";
 
-// 全ての初期化を実行
+gsap.registerPlugin(ScrollTrigger);
+
 initializeHamburgerMenu();
 initializeHeaderBackgroundToggle();
 initializeCultureGallery();

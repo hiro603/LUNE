@@ -8,7 +8,7 @@ layout > header
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 12px;
+    padding: var(--space-sm-plus) 12px;
     position: fixed;
     top: 0;
     left: 0;
@@ -17,7 +17,7 @@ layout > header
     background-color: transparent;
 
     @include f.mq() {
-        padding: 24px 65px;
+        padding: var(--space-md) 65px;
     }
 }
 
@@ -45,7 +45,7 @@ layout > header
 }
 
 .l-header-menu-head {
-    padding: 20px 12px;
+    padding: var(--space-sm-plus) 12px;
     @include f.mq() {
         display: none;
     }
@@ -133,7 +133,7 @@ layout > header
 
 .l-header-menu-open {
     display: grid;
-    gap: 8px;
+    gap: var(--space-xs);
 
     @include f.mq() {
         display: none;
@@ -142,7 +142,7 @@ layout > header
 
 .l-header-menu-close {
     display: inline-flex;
-    gap: 8px;
+    gap: var(--space-xs);
     align-items: center;
     transition: transform 0.3s;
     background-color: transparent;
@@ -160,7 +160,7 @@ layout > header
 
 .l-menu-line-wrap {
     display: grid;
-    gap: 8px;
+    gap: var(--space-xs);
 }
 
 .l-menu-line {

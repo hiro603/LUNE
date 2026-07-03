@@ -8,6 +8,8 @@ export const initializeHamburgerMenu = () => {
 
     const menuItems = document.querySelectorAll(".js-header-menu-nav-item");
 
+    if (!menu || !openBtn || !closeBtn) return;
+
     const line1 = document.querySelectorAll(".js-hamburger-line")[0];
     const line2 = document.querySelectorAll(".js-hamburger-line")[1];
     const menuBg = document.querySelector(".js-header-menu-bg");
